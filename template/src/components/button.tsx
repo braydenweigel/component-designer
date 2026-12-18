@@ -31,7 +31,7 @@ const baseClasses = "inline-flex shrink-0 items-center justify-center whitespace
 const variantClasses: Record<ButtonVariant, string> = {
     default: "bg-primary text-primary-foreground hover:bg-primary/80",
     secondary: "bg-secondary text-secondary-foreground hover:bg-foreground/10",
-    outline: " border border-border text-foreground hover:bg-muted",
+    outline: "bg-background border border-border text-foreground hover:bg-muted",
     ghost: "hover:bg-muted/80",
     link: "text-primary hover:underline",
     delete: "bg-delete text-delete-foreground hover:bg-delete/80",

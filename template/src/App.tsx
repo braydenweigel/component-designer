@@ -1,5 +1,6 @@
 import { Button } from "./components/button"
 import { Card } from "./components/card"
+import { Input } from "./components/input"
 import { ThemeToggle } from "./components/theme-toggle"
 
 function App() {
@@ -26,6 +27,10 @@ function App() {
         <Button variant="link">Link</Button>
         <Button variant="ghost">Ghost</Button>
       </div>
+    </Card>
+    <Card className="flex flex-row gap-2">
+      <Input placeholder="Default Input"/>
+      <Input variant="secondary" placeholder="Secondary Input"/>
     </Card>
   </div>
 }
